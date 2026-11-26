@@ -1,0 +1,106 @@
+<!DOCTYPE html>
+<html lang="es">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="description" content="Un recorrido por la tecnología y la innovación en Suecia: energía, movilidad, conectividad y ciencias de la vida." />
+    <meta name="theme-color" content="#173b32" />
+    <title>Suecia en movimiento — tecnología e innovación</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <header class="topbar">
+      <a class="brand" href="#inicio" aria-label="Norte Futuro, inicio">
+        <span class="swedish-flag" aria-hidden="true"></span>
+        <span>NORTE <span class="brand-light">/ FUTURO</span></span>
+      </a>
+      <button class="menu-toggle" type="button" aria-label="Abrir navegación" aria-expanded="false" aria-controls="siteNav"><span></span><span></span></button>
+      <nav class="site-nav" id="siteNav" aria-label="Navegación principal">
+        <a href="#panorama">Panorama</a><a href="#temas">Áreas de innovación</a><a href="#fuentes">Fuentes</a>
+      </nav>
+      <span class="edition"><i></i> Cuaderno de innovación · 2026</span>
+    </header>
+
+    <main>
+      <section class="hero" id="inicio" aria-labelledby="heroTitle">
+        <div class="hero-image" role="img" aria-label="Estocolmo y su arquitectura junto al agua"></div>
+        <div class="hero-overlay"></div>
+        <div class="hero-inner">
+          <div class="hero-meta"><span>Innovación nórdica</span><span>59°19′ N — 18°04′ E</span></div>
+          <div class="hero-title-block">
+            <p class="hero-kicker">Suecia / Ideas en acción</p>
+            <h1 id="heroTitle">El futuro<br />con la <em>Tecnología.</em></h1>
+            <div class="hero-foot"><p>Una mirada a las tecnologías que están transformando la energía, las ciudades y la vida cotidiana sueca.</p><a class="scroll-cue" href="#panorama" aria-label="Bajar al panorama">↓</a></div>
+          </div>
+        </div>
+        <div class="hero-location"><span>Estocolmo, Suecia</span><span>01 — 04</span></div>
+      </section>
+
+      <section class="intro page-width" id="panorama" aria-labelledby="introTitle">
+        <div class="section-label"><span>01 / Panorama</span><span>La innovación como proyecto compartido</span></div>
+        <div class="intro-grid">
+          <h2 id="introTitle">Ideas que pasan<br />del laboratorio <span>a la vida.</span></h2>
+          <div class="intro-copy"><p>En Suecia, universidades, empresas y organismos públicos colaboran para convertir la investigación en soluciones concretas. El reto no es solo inventar: también es hacer que la tecnología sea útil, responsable y sostenible.</p><a class="under-link" href="#temas">Explorar las áreas <span>↘</span></a></div>
+        </div>
+        <div class="fact-row" aria-label="Datos de contexto">
+          <div class="fact"><strong>2045</strong><span>Meta sueca para alcanzar cero emisiones netas</span></div>
+          <div class="fact"><strong>5G</strong><span>Conectividad que habilita servicios y nuevas industrias</span></div>
+          <div class="fact"><strong>Colaborar</strong><span>Un motor central del ecosistema de investigación</span></div>
+          <p class="fact-note">La transición digital y climática avanza en paralelo. Consulta las fuentes al final.</p>
+        </div>
+      </section>
+
+      <section class="discover" id="temas" aria-labelledby="topicsTitle">
+        <div class="page-width">
+          <div class="section-label"><span>02 / En desarrollo</span><span>Cuatro campos de transformación</span></div>
+          <div class="topics-heading"><h2 id="topicsTitle">Tecnología con<br />impacto <em>real.</em></h2><p>Busca un tema o filtra por área para recorrer las iniciativas y desafíos del país.</p></div>
+          <div class="tools-row">
+            <label class="search-box"><span class="search-glass" aria-hidden="true"></span><span class="sr-only">Buscar por tema</span><input id="searchInput" type="search" placeholder="Buscar por tema" autocomplete="off" /></label>
+            <div class="filters" role="group" aria-label="Filtrar por área">
+              <button type="button" class="filter is-selected" data-filter="all" aria-pressed="true">Todas</button>
+              <button type="button" class="filter" data-filter="energia" aria-pressed="false">Energía</button>
+              <button type="button" class="filter" data-filter="movilidad" aria-pressed="false">Movilidad</button>
+              <button type="button" class="filter" data-filter="digital" aria-pressed="false">Digital</button>
+              <button type="button" class="filter" data-filter="salud" aria-pressed="false">Salud</button>
+            </div>
+          </div>
+          <p class="result-count" id="resultCount" aria-live="polite"></p>
+          <div class="topic-grid" id="topicGrid">
+            <article class="topic topic-feature" data-category="energia" data-search="energia renovable hidroelectrica eolica red electrica transicion climatica almacenamiento">
+              <div class="topic-art art-energy"><span class="art-number">01</span><span class="art-sun" aria-hidden="true"></span><span class="art-caption">Energía / transición</span></div>
+              <div class="topic-copy"><p class="topic-type">Energía limpia</p><h3>Una red lista para renovarse</h3><p>La hidroelectricidad y la energía eólica son parte de la matriz sueca. El siguiente paso requiere redes flexibles, almacenamiento y mejor gestión de la demanda.</p><a href="https://www.energimyndigheten.se/en/" target="_blank" rel="noreferrer">Agencia Sueca de Energía <span>↗</span></a></div>
+            </article>
+            <article class="topic" data-category="movilidad" data-search="movilidad transporte electrico autobuses carga vehiculos ciudad sostenible transporte publico">
+              <div class="topic-art art-mobility"><span class="art-number">02</span><span class="art-road" aria-hidden="true"></span><span class="art-caption">Movilidad / urbana</span></div>
+              <div class="topic-copy"><p class="topic-type">Ciudades en movimiento</p><h3>Electrificar el trayecto</h3><p>El transporte eléctrico y las soluciones de carga abren oportunidades para reducir emisiones. El desafío está en integrar infraestructura, energía y movilidad diaria.</p><a href="https://www.business-sweden.com/" target="_blank" rel="noreferrer">Business Sweden <span>↗</span></a></div>
+            </article>
+            <article class="topic" data-category="digital" data-search="digital conectividad 5g ericsson telecomunicaciones redes inteligencia artificial innovacion">
+              <div class="topic-art art-digital"><span class="art-number">03</span><span class="art-signal" aria-hidden="true">◌</span><span class="art-caption">Digital / conectada</span></div>
+              <div class="topic-copy"><p class="topic-type">Conectividad</p><h3>La próxima señal</h3><p>Con una trayectoria destacada en telecomunicaciones, Suecia participa en el desarrollo de redes 5G y en la investigación de la conectividad del futuro.</p><a href="https://www.ericsson.com/en/5g" target="_blank" rel="noreferrer">Investigación 5G de Ericsson <span>↗</span></a></div>
+            </article>
+            <article class="topic" data-category="salud" data-search="salud digital telemedicina datos sanitarios investigacion ciencias de vida bienestar privacidad">
+              <div class="topic-art art-health"><span class="art-number">04</span><span class="art-cross" aria-hidden="true">+</span><span class="art-caption">Salud / humana</span></div>
+              <div class="topic-copy"><p class="topic-type">Ciencias de la vida</p><h3>Más cerca, también en salud</h3><p>La digitalización crea nuevas posibilidades para el cuidado y la investigación médica. Privacidad, acceso equitativo y confianza siguen siendo indispensables.</p><a href="https://www.vinnova.se/en/" target="_blank" rel="noreferrer">Vinnova · innovación <span>↗</span></a></div>
+            </article>
+          </div>
+          <p class="empty-message" id="emptyMessage" hidden>No hay resultados para esa búsqueda. Prueba con otro término.</p>
+        </div>
+      </section>
+
+      <section class="closing page-width"><p class="section-label"><span>03 / La mirada</span><span>Innovar también es elegir</span></p><blockquote>El progreso importa cuando mejora la vida <em>de todas las personas.</em></blockquote><div class="closing-foot"><span>Investigación · colaboración · sostenibilidad</span><a class="under-link" href="#fuentes">Ver fuentes <span>↘</span></a></div></section>
+    </main>
+
+    <footer class="footer" id="fuentes">
+      <div class="footer-inner page-width">
+        <div class="footer-brand"><a class="brand brand-inverse" href="#inicio"><span class="swedish-flag" aria-hidden="true"></span><span>NORTE <span class="brand-light">/ FUTURO</span></span></a><p>Una mirada a la tecnología<br />y la innovación en Suecia.</p></div>
+        <div class="sources"><p class="footer-label">Fuentes y lectura adicional</p><a href="https://www.government.se/government-policy/swedens-climate-policy-framework/" target="_blank" rel="noreferrer">Gobierno de Suecia · marco climático <span>↗</span></a><a href="https://www.energimyndigheten.se/en/" target="_blank" rel="noreferrer">Agencia Sueca de Energía <span>↗</span></a><a href="https://www.vinnova.se/en/" target="_blank" rel="noreferrer">Vinnova · agencia de innovación <span>↗</span></a><a href="https://www.cesaer.org/" target="_blank" rel="noreferrer">CESAER · universidades de ciencia y tecnología <span>↗</span></a></div>
+        <div class="footer-meta"><span>Contenido divulgativo</span><span>Edición 2026</span><a href="#inicio">Volver arriba ↑</a></div>
+      </div>
+      <div class="footer-bottom"><span>Suecia / 59°19′ N</span><span>Mirar hacia adelante</span></div>
+    </footer>
+    <script src="script.js"></script>
+  </body>
+</html>
